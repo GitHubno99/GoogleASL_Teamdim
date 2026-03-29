@@ -1,0 +1,50 @@
+[project]
+name = "building-energy-graphrag"
+version = "0.1.0"
+description = "GraphRAG system for building energy efficiency analysis using Neo4j and Vertex AI"
+requires-python = ">=3.11"
+dependencies = [
+    "google-cloud-aiplatform>=1.60.0",
+    "google-genai>=1.0.0",
+    "neo4j>=5.20.0",
+    "python-dotenv>=1.0.0",
+    "click>=8.1.0",
+    "pydantic>=2.0.0",
+    "rich>=13.0.0",
+]
+
+[project.optional-dependencies]
+langchain = [
+    "langchain>=1.0.0",
+    "langchain-google-genai>=4.0.0",
+    "langchain-neo4j>=0.5.0",
+    "langchain-experimental>=0.3.0",
+    "langgraph>=1.0.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "ruff>=0.4.0",
+]
+
+[project.scripts]
+graphrag = "src.cli:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

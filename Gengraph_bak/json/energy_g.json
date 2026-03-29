@@ -1,0 +1,122 @@
+{
+    "metadata": {},
+    "content": [
+        {
+            "page_number": 1,
+            "page_title": "1. 建築物の形態学的パラメータと熱負荷動態の解析：エネルギー効率データセットを用いた建築環境工学の研究  \n2. 建築物のエネルギー性能評価と熱移動メカニズム：Energy Efficiencyデータセットによる統合的解析  \n3. 建築物の熱負荷とエネルギー効率の学際的解析：物理原則と最新シミュレーション動向の統合\n\n建築物の形態学的パラメータと熱負荷動態の解析：エネルギー効率データセットを用いた建築環境工学の研究, 建築物のエネルギー性能評価と熱移動メカニズム：Energy Efficiencyデータセットによる統合的解析, 建築物の熱負荷とエネルギー効率の学際的解析：物理原則と最新シミュレーション動向の統合",
+            "page_summary": "建物のエネルギー性能評価は、持続可能な都市開発に不可欠です。本資料は、建物の形状や面積などの要素が冷暖房負荷に与える影響を、物理法則や最新のシミュレーションを用いて総合的に解析しています。",
+            "page_summary_vectored": "",
+            "text": "# 建築物の形態学的パラメータと熱負荷動態の 統合的解析:エネルギー効率データセットに基 づく建築環境工学の学際的研究\n\n建築物のエネルギー性能の定量的評価は、持続可能な都市開発と気候変動対策の要となる領域で\nある。建築設計の初期段階において、将来的なエネルギー需要を予測することは、運用コストの削\n減のみならず、カーボンニュートラルの実現に向けた不可欠なプロセスである。A. TsanasおよびA.\nXifaraによって構築され、カリフォルニア大学アーバイン校(UCI) の機械学習リポジトリに寄贈された\n「Energy Efficiency」データセットは、建築物の幾何学的パラメータが暖房負荷(Heating Load) およ\nび冷房負荷(Cooling Load)に与える影響を理解するための、最も標準的かつ詳細な学術リソース\nの一つとなっている1。本報告書では、当該データセットに含まれる8つの特徴量(X1~×8)および2つ\nの目的変数(Y1, Y2)の背後にある建築環境工学および建築物理学のドメイン知識を、教科書的な物\n理原則から最新の建築エネルギーシミュレーションの動向に至るまで、網羅的に統合·解析する。\n\n\n## 建築エネルギー消費の物理的基盤と熱移動のメカニズム\n\n建築物におけるエネルギー消費の大部分は、室内環境の熱的快適性を維持するための空調(\nHVAC)システムによって占められている。この熱負荷を決定するのは、建築物外皮(エンベロープ)\nを介した室内外のエネルギー交換である4。熱移動の物理的プロセスは、伝導、対流、放射の三形態\nに大別され、これらが相互に作用することで建物の熱的挙動が規定される。\n\n\n## 熱伝導と外皮の熱抵抗\n\n伝導は、壁、屋根、床などの固体を介した熱移動であり、建築外皮を通じた熱損失および熱獲得の\n主要な経路である。熱伝導率は、フーリエの法則に基づき、以下の式で記述される。\n\ndQ = - kA\ndt\n\nここで、k は材料の熱伝導率、Aは伝熱面積、△T は温度差、ムは材料の厚さを示す。建築実務\nでは、材料の厚さと熱伝導率の比である熱抵抗(K値)や、その逆数である熱貫流率( 値)が評\nU\n価指標として用いられる。Energy Efficiencyデータセットにおいて、表面積(X2)、壁面積(X3)、屋根\n面積(X4)といったパラメータは、この伝熱面積 Aを規定するものであり、熱負荷に対して直接的な\n線形関係を持つ1。\n\n\n## 対流と隙間風による熱移動\n\n対流は、空気などの流体の移動を伴う熱伝達である。建築物においては、壁面と空気の間の表面熱\n伝達だけでなく、意図しない空気の流入·流出である「浸入換気(隙間風)」が極めて重要な役割を果\n",
+            "text_vectored": "",
+            "image": {}
+        },
+        {
+            "page_number": 2,
+            "page_title": "建築物の形状と熱負荷に関する物理的原理, スタック効果・日射熱取得と建築形状パラメータの解説, 建物形状パラメータと室内環境への影響",
+            "page_summary": "建物の高さが増すと、室内外の温度差による圧力差（スタック効果）が強まり、換気による暖房負荷が増加します。窓面積や配置は日射熱取得に影響し、冷暖房負荷に関係します。建物形状の主要パラメータも定義されています。",
+            "page_summary_vectored": "",
+            "text": "たす。特に、建物の高さ(X5)が増加すると、室内外の空気の温度差(密度差)に起因する圧力差に\nよって、下層部から外気を吸い込み上層部から排気する「スタック効果(煙突効果)」が顕著になる13\n。\n\nスタック効果による圧力差$\\Delta P$は、以下の理論式で近似される。\n\nAP = C . h Tout - Tm)\n1\n1\nin\n\nここで、んは中性帯からの距離(高さに関連)、「は絶対温度を示す14。データセットにおいて、全体\nの高さ(X5)が3.5mから7.0mへ変化することは、この圧力差を倍増させ、浸入換気による暖房負荷\nの増大を招く物理的なトリガーとなる13。\n\n\n# 放射と日射熱取得の物理\n\n放射は電磁波によるエネルギー移動であり、窓(開口部)を介した日射取得が最大の関心事となる\n。日射熱取得係数(SHGC)は、入射した日射エネルギーのうち室内へ流入する割合を示し、これが\n高いほど冷房負荷を増大させ、低いほど冬場の暖房負荷軽減の機会を損失させる10。データセット\nの窓面積(X7)および窓の配置(X8)は、この放射エネルギーの受容体としての建物の特性を規定し\nている !。\n\n\n# 建築物形状パラメータの定義と物理的意義(X1~×5)\n\nデータセットの冒頭5つの変数(X1~×5)は、建物の幾何学的な形態を記述するものである。これら\nの変数は、一定の容積を持つ12種類の基本形状を基に、アスペクト比や高さを変化させることで生\n成されたものである !。\n\n\n<table>\n<caption>表1:幾何学的特徴量の定義と物理的単位</caption>\n<tr>\n<th>符号</th>\n<th>特徴量名</th>\n<th>物理的意味</th>\n<th>単位</th>\n<th>性質</th>\n</tr>\n<tr>\n<td>X1 ☒</td>\n<td>Relative Compactness</td>\n<td>相対的コンパクト ネス:形状の立方 体への近さ</td>\n<td>無次元</td>\n<td>連続値</td>\n</tr>\n<tr>\n<td>X2 ☒</td>\n<td>Surface Area</td>\n<td>総表面積:室内 外の境界となる</td>\n<td>m2</td>\n<td>連続値</td>\n</tr>\n</table>\n",
+            "text_vectored": "",
+            "image": {}
+        },
+        {
+            "page_number": 3,
+            "page_title": "建物の形状と外皮面積が熱負荷に与える影響, 建築設計における相対的コンパクトネスと外皮面積の役割, 壁面積・屋根面積・全高の熱負荷への関係性",
+            "page_summary": "建物の形状や外壁・屋根の面積は、熱損失や熱獲得に大きく影響する。特に壁面積や屋根面積が増えると熱負荷が増加し、省エネ設計ではこれらの面積や断熱性能の管理が重要となる。",
+            "page_summary_vectored": "",
+            "text": "<table>\n<tr>\n<th></th>\n<th></th>\n<th>面積</th>\n<th></th>\n<th></th>\n</tr>\n<tr>\n<td>X3</td>\n<td>Wall Area</td>\n<td>壁面積:垂直面 の総和</td>\n<td colspan=\"2\">m 2 連続値</td>\n</tr>\n<tr>\n<td>X4</td>\n<td>Roof Area</td>\n<td>屋根面積:水平 上面の総和</td>\n<td>m2</td>\n<td>連続値</td>\n</tr>\n<tr>\n<td>X5</td>\n<td>Overall Height</td>\n<td>全高:階数やス タック効果に影響</td>\n<td>m</td>\n<td>離散的連続値</td>\n</tr>\n</table>\n\n\n# X1: 相対的コンパクトネス(Relative Compactness)\n\n相対的コンパクトネス(RC)は、建物の体積( )と表面積(S)の関係を、基準となる立方体のそれ\n☒\nと比較した指標である21。物理的には「形状係数」の逆数としての性質を持ち、RC値が高いほど形状\nは立方体に近く、体積あたりの表面積が小さいことを意味する22。\n\n熱学的な観点からは、RCが高い(コンパクトな)建物は、外気に接する境界が最小限に抑えられてい\nるため、熱損失·熱獲得が抑制される23。データセットの解析において、X1は暖房負荷(Y1)と強い負\nの相関を示すことが一般的であり、建築設計における「形態の効率化」が最もコスト対効果の高い省\nエネ手法であることを物理的に裏付けている12。\n\n\n## X2, X3, X4: 外皮面積の細分化\n\n表面積(X2)は、壁面積(X3)、屋根面積(X4)、および床面積の合計である1。ただし、本データセット\nでは体積が一定であるため、これら三つの変数間には強い多重共線性(マルチコリニアリティ)が存\n在する12。特に、壁面積(X3)は窓が設置される場所であるため、日射取得の影響を強く受けるー\n方、屋根面積(X4)は太陽高度が高い夏季の熱負荷に大きく寄与する11。\n\n物理的な熱負荷計算において、外皮を介した熱貫流は\nQ =U · A · △T\nで表されるため、面積\nAの増大はそのまま熱負荷の増大に直結する。データセット内の解析事例では、壁面積(X3)が暖\n房負荷に対して有意な正の影響を与えることが示されており、垂直外皮の断熱性能と面積の制御が\nエネルギー効率の鍵となる11。\n",
+            "text_vectored": "",
+            "image": {}
+        },
+        {
+            "page_number": 4,
+            "page_title": "建物の高さ・方位・窓設定が熱負荷に与える影響, 建築環境とパッシブデザイン変数の解説, 建物の高さ・方位・窓設定の物理的影響",
+            "page_summary": "建物の高さは1階・2階相当で扱われ、熱負荷や換気に大きく影響します。方位や窓面積・配置は、日射や断熱性に関わり、エネルギー効率や冷暖房負荷を左右します。",
+            "page_summary_vectored": "",
+            "text": "# ×5:建物の高さと階数\n\n高さ(X5)は、本データセットでは3.5m(1階建て相当)と7.0m(2階建て相当)の二値的に扱われるこ\nとが多い19。高さの変化は単なる面積の変化に留まらず、前述のスタック効果を誘発し、自然換気や\n漏気のパターンを根本的に変化させる13。\n\nまた、高さは「熱的なゾーニング」にも影響を与える。1階建てと2階建てでは、屋根面積と床面積の比\n率が異なり、地面からの熱伝導や天井裏の熱負荷のバランスが変化する11。データセットにおいて\nは、X5は熱負荷の予測において極めて重要な変数(VIP: Variable Importance in the Projection) と\nして識別されており、建物の垂直的な広がりがエネルギー密度に及ぼす影響を顕著に示している12。\n\n\n# 建築環境と受動的設計の変数(X6~×8)\n\n後半の三つの変数(X6~X8)は、建物が周囲の環境、特に太陽光とどのように相互作用するかを規\n定する。これらは「パッシブデザイン」の核となる要素である5。\n\n\n<table>\n<caption>表2:方位および窓設定のエンコーディング</caption>\n<tr>\n<th>符号</th>\n<th>特徴量名</th>\n<th>設定値·エンコーディン グ</th>\n<th>物理的影響</th>\n</tr>\n<tr>\n<td>X6</td>\n<td>Orientation</td>\n<td>2:北,3:東,4:南,5:西</td>\n<td>方位別日射取得量、卓 越風の影響</td>\n</tr>\n<tr>\n<td>X7</td>\n<td>Glazing Area</td>\n<td>0%, 10%, 25%, 40% (床面積比)</td>\n<td>透過熱取得、断熱欠損 の割合</td>\n</tr>\n<tr>\n<td>X8</td>\n<td>Glazing Distribution</td>\n<td>○:なし,1:均等,2:北偏, 3:東偏,4:南偏,5:西偏</td>\n<td>日射取得の時間帯別 ピーク制御</td>\n</tr>\n</table>\n\n\n# X6:方位(Orientation)の動態\n\n方位(X6)は、建物の主軸がどちらを向いているかを示す。シミュレーションの舞台となったギリシャ·\nアテネのような北半球の中緯度地域では、南向き(X6=4)の開口部は冬場に低い角度の太陽光を\n取り込み、暖房負荷を軽減する効果がある20。一方で、西向き(X6=5)の開口部は、外気温が最高に\n達する午後に強い日射を受けるため、過熱を招き冷房負荷を著しく増大させる原因となる31。\n",
+            "text_vectored": "",
+            "image": {}
+        },
+        {
+            "page_number": 5,
+            "page_title": "窓面積と配置が建物の熱負荷に与える影響, 建築物の熱負荷に関する窓の面積・配置・方位の役割, 暖房・冷房負荷に対する窓面積と配置の最適化",
+            "page_summary": "窓の面積や配置は、季節や方位によって室内の熱負荷に大きく影響します。窓が多いと断熱性が下がる一方、冬は日射で暖房負荷が減る場合もあります。配置によって冷暖房の効率が変わり、省エネ設計の重要な要素です。",
+            "page_summary_vectored": "",
+            "text": "方位の物理的影響は季節によって逆転する。夏季には太陽高度が高いため、南面の窓は庇(オー\nバーハング)などで遮蔽しやすいが、東面や西面は太陽高度が低いため、遮蔽が困難であり直達日\n射が室内の奥深くまで到達する31。このため、X6は単純な線形変数ではなく、窓面積(X7)や配置(\nX8)との交互作用を通じて熱負荷に影響を及ぼす16。\n\n\n# X7 :窓面積(Glazing Area)の熱的トレードオフ\n\n窓面積(X7)は、床面積に対する開口部面積の比率として定義される11。建築物理において、窓は\n「熱的な弱点」である。一般的な断熱壁の 値が0.2~0.5W /m K 程度であるのに対し、高\n性能な複層ガラスであってもり 値は1.0~2.0W/m2K に留まる10。したがって、窓面積が増大\nすれば、伝流による熱損失·熱獲得が増大する。\n\nしかし、窓は日射熱(放射エネルギー)の取り込み口でもある10。データセットを用いた研究では、窓\n面積の増大は暖房負荷を減少させる場合(冬季の日射取得が熱損失を上回る場合)と、冷房負荷を\n激増させる場合の両面が観察される16。このバランスを最適化することが、省エネ建築設計の要諦で\nある。\n\n\n# X8: 窓の配置(Glazing Area Distribution)\n\nX8は、総窓面積がどの外壁面に集中しているかを示す。設定値には、全方位に25%ずつ配分する\n「均等(Uniform)」設定のほか、特定の面(北、東、南、西)に55%を集中させ、残りの三面に15%ず\nつ配分する「偏重」設定が含まれる18。\n\n物理的には、この配置は「熱取得のタイミング」を決定する18。例えば、南面偏重(X8=4)は冬季の暖\n房エネルギー削減に最も効果的であり、北面偏重(X8=2)は冷房負荷の抑制と安定した昼光利用に\n適している16。データセットを用いた非線形モデルの解析によれば、X8と×6(方位)の組み合わせが、\nピーク負荷の発生時間をシフトさせ、建物全体のエネルギー需要プロファイルを形作ることが示され\nている3。\n\n\n# 目的変数の解釈:暖房負荷(Y1)と冷房負荷(Y2)\n\n本データセットの最終的なターゲットである暖房負荷(Y1)と冷房負荷(Y2)は、室内温度を一定の範\n囲(設定温度)に維持するために必要な、床面積あたりの年間熱エネルギー量(kWh/m\" )である\n1\n\n。\n\n\n# 熱負荷の定義と境界条件\n\nシミュレーションソフトウェア「Ecotect」において、熱負荷は以下のバランス式に基づいて計算され\nる。\n\nQload = Qtrans + Qvent + Qsolar + Qint - Qstorage\n",
+            "text_vectored": "",
+            "image": {}
+        },
+        {
+            "page_number": 6,
+            "page_title": "1. 建物の熱負荷とシミュレーション環境に関する解説\n2. 暖房・冷房負荷の相関とEcotectによる建物熱解析\n3. 建築形態・気候が与える熱負荷の物理的要因とシミュレーション手法\n\n建物の熱負荷とシミュレーション環境に関する解説, 暖房・冷房負荷の相関とEcotectによる建物熱解析, 建築形態・気候が与える熱負荷の物理的要因とシミュレーション手法",
+            "page_summary": "建物の断熱・気密性能や窓面積が暖房・冷房負荷に与える影響を解説。シミュレーションはEcotectを用い、建物形状や環境配置の違いによる熱負荷の変化を分析している。",
+            "page_summary_vectored": "",
+            "text": "● Qtrans :外皮を介した貫流熱(X1~×4,X7に関連)\n\n● Qvent :換気·隙間風による熱移動(X5に関連)\n\n● Q solar :窓からの日射取得(X6~×8に関連)\n\n● Qint :内部発熱(照明、家電、居住者)20\n\n● Q storage :建物の熱容量による蓄熱(構造材の質量に依存)5\n\nデータセットの生成過程では、内部発熱は居住者7名分、顕熱5\nW /m2\n潜熱2\nW/m としてー\n定に保たれている3。設定温度は暖房19℃、冷房24℃のサーモスタット設定が採用されており、この\n範囲を逸脱しそうになった際にHVACシステムが作動し、その消費エネルギーが記録される20。\n\n\n# Y1とY2の相関と物理的差異\n\n暖房負荷(Y1)と冷房負荷(Y2)は、非常に高い正の相関(r~ 0.975)を示すことが知られている41\n。これは、断熱性能や気密性能が低い「質の悪い外皮」を持つ建物は、冬には熱が逃げやすく、夏に\nは熱が侵入しやすいため、両方の負荷が同時に高くなるという物理的現実を反映している20。\n\nしかし、特定の条件下ではY1とY2の挙動は分離する。例えば、高断熱高気密な建物において窓面\n積(X7)を増大させた場合、日射取得によって暖房負荷(Y1)は劇的に減少するが、冷房負荷(Y2)は\nオーバーヒートによって増大する16。このような「非線形なトレードオフ」を捉えることが、本データセッ\nトを用いた機械学習モデルの真の価値である。\n\n\n# シミュレーション環境のドメイン知識: Ecotectとアテネの気候\n\nデータセットの妥当性を理解するためには、シミュレーションが実行されたソフトウェアの特性と、対\n象となった地域の気象データを考慮する必要がある。\n\nEcotect 2011 :シミュレーションのアルゴリズム\n\nEcotectは、建築家が設計初期段階で環境性能を視覚化するために開発されたツールである1。その\n熱計算エンジンは「アドミッタンス法(CIBSE Admittance Method)」を採用している。これは、壁体の\n熱容量による熱の遅れ(タイムラグ)や振幅減少(ディクリメントファクター)を簡略化した周期定常法\nで計算するものであり、建物の「熱慣性」を考慮した分析が可能である20。\n\nデータセットに含まれる12種類の形状は、単なる容積の塊(Cell) としてだけでなく、より複雑な多ゾー\nンモデル(CellComplex)としても検討されており、内部の熱移動も考慮されている可能性がある42。\n材料特性はすべての建物で同一に設定されており、純粋に「建築形態(Geometry)」と「環境配置(\nEnvironment)」の影響を抽出することに成功している18。\n\nアテネの気候プロファイル\n",
+            "text_vectored": "",
+            "image": {}
+        },
+        {
+            "page_number": 7,
+            "page_title": "地中海性気候下における建築エネルギー予測と機械学習の活用, 建築エネルギー効率向上のための統計的学習と特徴量設計, 非線形モデルによる建築エネルギー負荷予測の最前線",
+            "page_summary": "本ページは、地中海性気候を持つ都市を想定した建物のエネルギー効率評価について解説。建物形状や方位が熱負荷に大きく影響し、特徴量の多重共線性対策や非線形モデルの活用が高精度な予測に不可欠であると述べている。",
+            "page_summary_vectored": "",
+            "text": "シミュレーションはギリシャのアテネを想定している20。アテネは地中海性気候(Csa)に属し、以下の\nような特徴を持つ。\n\n● 冬季: 比較的温暖だが、暖房を必要とする程度の低温期間がある。日射量は比較的豊富であ\nる20。\n\n● 夏季:高温乾燥。太陽高度が高く、日射遮蔽が冷房負荷抑制の最優先課題となる20。\n\nこの気候特性は、パッシブデザインの有効性が非常に高い地域であることを示唆している。方位(X6\n)やコンパクトネス(X1)が熱負荷に与える影響が顕著に現れるのは、このような季節変化と強い日\n射が存在する環境下でのシミュレーションだからである20。\n\n\n# 建築エネルギー効率と統計的学習の統合\n\nデータセットを機械学習の観点から扱う際、建築学的なドメイン知識は特徴量エンジニアリングやモ\nデル解釈の指針となる。\n\n\n## 特徴量の多重共線性とその処理\n\n前述の通り、X1(コンパクトネス)、X2(表面積)、X3(壁面積)、X4(屋根面積)、X5(高さ)の間には数\n学的な拘束関係がある12。体積 が一定であるため、高さ が決まれば水平投影面積(屋根面積\nH\nX4) が定まり、それによって壁面積X3や表面積X2のとり得る範囲が限定される12。\n\n統計モデルにおいて、すべてのArea系変数(X2, X3, X4)を同時に投入すると、分散拡大係数(VIF)\nが無限大に達し、係数の推定が不安定になる12。熟練したデータアナリストは、これらを統合して「外\n皮平均熱貫流率(UA値)」に相当する指標を合成するか、あるいは物理的に最も寄与の大きいX1や\nX7に焦点を絞って分析を行う18。\n\n\n## 非線形相互作用の重要性\n\n線形回帰モデルでもある程度の精度(\n~ 0.85 ~ 0.90\n)は得られるが、ランダムフォレストや\n勾配ブースティング、深層学習などの非線形モデルを用いることで、\nR2 > 0.99\nという極めて高い\n精度が達成されている2。これは、建築エネルギー物理が以下のようないくつかの非線形要素を含ん\nでいるためである。\n\n1\\. 影の効果: 方位と窓の配置による日射取得は、正弦波的な変化を伴う。\n\n2\\. スタック効果:高さと温度差の積によって浸入換気量が決まる。\n\n3\\. 飽和特性: 窓面積が一定を超えると、冬季の過熱によってそれ以上の暖房負荷削減が進まな\nくなる一方、冷房負荷は急勾配で上昇する37。\n\nこれらの非線形性を捉える能力が、現代のデータ駆動型建築エネルギー予測の核心である3。\n\n建築政策と将来の展望:ZEH/ZEBへの適用\n",
+            "text_vectored": "",
+            "image": {}
+        },
+        {
+            "page_number": 8,
+            "page_title": "1. 建築物のエネルギー効率最適化とデータ駆動設計：ZEH/ZEB基準とUCIデータセットの活用  \n2. ZEH/ZEB設計階層とリアルタイム予測：機械学習による建築エネルギー効率化  \n3. 持続可能な建築設計のためのエネルギー効率データ解析とデジタルツイン技術\n\n1案目, 2案目, 3案目",
+            "page_summary": "本データセットは、建物の形状や配置など設計段階の工夫がエネルギー効率に大きく影響することを示し、機械学習による即時予測で最適な省エネ設計を支援する。持続可能な建築実現に不可欠な知見を提供する。",
+            "page_summary_vectored": "",
+            "text": "本データセットから得られる知見は、日本を含む世界各国で推進されている「ネット·ゼロ·エネル\nギー·ハウス(ZEH)」や「ネット·ゼロ·エネルギー·ビル(ZEB)」の基準策定に直結している36。\n\n\n# ZEH/ZEBの設計階層\n\nエネルギー効率の最適化には明確な優先順位があり、データセットの変数はその最下層(土台)を\n形成している。\n\n● 第一階層:パッシブ設計(データセットの範囲)建物の形状(X1, X5)、配置(X6)、開口部計画(\nX7,X8)を最適化し、建物の「素」の性能を高める5。\n\n● 第二階層:高効率設備 HVAC、照明、給湯などの機器効率を向上させる36。\n\n● 第三階層:創エネルギー 太陽光発電(PV)などを用いて、消費するエネルギー以上のエネル\nギーを産出する40。\n\n日本のZEH基準においても、外皮平均熱貫流率( A値)や冷房期の平均日射熱取得率(\n$\\eta_{AC}$値)が厳格に規定されており、これらはデータセットにおける表面積、断熱、方位、窓面\n積の物理的関係そのものである44。\n\n\n## リアルタイム予測とデジタルツイン\n\n本データセットを用いた高精度な機械学習モデルの構築は、将来の「デジタルツイン」技術への道を\n切り拓いている3。建設前の設計段階において、建築家がCAD上で形状を微調整するたびに、背後\nで学習済みモデルが瞬時に熱負荷(Y1, Y2)を算出する。これにより、従来の重厚なシミュレーション\nソフトウェアを使わずに、無数の設計案からエネルギー効率の最適解を探索することが可能となる42\n。\n\n\n# 結論\n\nUCI Energy Efficiencyデータセットは、単なる数値の集合ではなく、建築物理学と熱力学の諸原則が\n凝縮された幾何学的·環境的相互作用の記録である。相対的コンパクトネス(X1)や全高(X5)といっ\nた形態パラメータは、建物の熱伝導および対流のベースラインを規定し、方位(X6)や窓の特性(X7,\nX8)は、放射エネルギーという動的な外的入力を制御する。\n\n本解析を通じて、建築物のエネルギー効率化は、断熱材の追加といった「材料的」アプローチ以前\nに、建物の形状と配置という「設計的」アプローチによって決定的な影響を受けることが再確認され\nた5。機械学習が提供する予測の即時性と高精度化は、この物理的原則を現代の設計ワークフロー\nへとシームレスに統合し、カーボンニュートラル社会に向けた高精度な建築設計を実現するための\n強力な武器となる3。設計者がこれらの物理的変数を深く理解し、データ駆動型の洞察を活用するこ\nとは、持続可能な建築の未来を形作る上での必須要件であると言える。\n\n\n# 引用文献\n\n1\\. Energy Efficiency - UCI Machine Learning Repository, 3月 20, 2026にアクセス、\nhttps://archive.ics.uci.edu/ml/datasets/energy+efficiency\n",
+            "text_vectored": "",
+            "image": {}
+        },
+        {
+            "page_number": 9,
+            "page_title": "1. 建物のエネルギー効率とHVACシステムに関する最新研究・技術ガイド  \n2. 住宅・建築物のエネルギー性能評価と最適化手法まとめ  \n3. 建築物の熱管理・省エネ設計に関する参考資料一覧  \n\n建物のエネルギー効率とHVACシステムに関する最新研究・技術ガイド, 住宅・建築物のエネルギー性能評価と最適化手法まとめ, 建築物の熱管理・省エネ設計に関する参考資料一覧",
+            "page_summary": "住宅や建物のエネルギー性能評価、空調システムの効率化、断熱や窓の性能、建物の高さによる空気の流れ（煙突効果）など、建物の省エネ設計や快適性向上に関する情報源をまとめたページです。",
+            "page_summary_vectored": "",
+            "text": "2\\. Accurate quantitative estimation of energy performance of ... , 3月 20, 2026にアク\nセス、\nhttps://www.research.ed.ac.uk/en/publications/accurate-quantitative-estimation-\n\nof-energy-performance-of-residen/\n\n3\\. Accurate quantitative estimation of energy performance of residential buildings\nusing statistical machine learning tools | Request PDF - ResearchGate, 3月 20,\n2026にアクセス、\n\nhttps://www.researchgate.net/publication/257227240 Accurate_quantitative_esti\nmation of energy performance_of residential buildings_using_statistical machi\nne learning tools\n\n4\\. HVAC Integration of the Building Envelope | WBDG, 3月 20, 2026にアクセス、\nhttps://www.wbdg.org/resources/hvac-integration-building-envelope\n\n5\\. How Building Physics Optimizes HVAC System Efficiency: Smart Design for\nComfort and Energy Savings - symetrix, 3月 20, 2026にアクセス、\nhttps://symetrix.co.nz/building-physics-optimizes-hvac-system-efficiency/\n\n6\\. Principles of Heating and Cooling - Department of Energy, 3月 20, 2026にアクセ\nス、https://www.energy.gov/energysaver/principles-heating-and-cooling\n\n7\\. Managing Enclosure Heat Flows | WBDG - Whole Building Design Guide, 3月 20,\n2026にアクセス、\nhttps://www.wbdg.org/resources/managing-enclosure-heat-flows\n\n8\\. Keeping The Heat In - Section 2: How your house works - Natural Resources\nCanada, 3月 20,2026にアクセス、\n\nhttps://natural-resources.canada.ca/energy-efficiency/home-energy-efficiency/k\neeping-heat-section-2-your-house-works\n\n9\\. Physics of Energy Efficient Buildings, 3月 20, 2026にアクセス、\nhttps://home.agh.edu.pl/~kozlow/fizyka/energooszczedny%20dom/Physics%20of\n%20Energy%20Efficient%20Buildings.pdf\n\n10\\. Investigation of the Effect of window Glazing on the Cooling Loads of Buildings -\nIJASE, 3月 20,2026にアクセス、\nhttps://mahendrapublications.com/Document/MP406532.pdf\n\n11\\. Analysis of Energy efficiency on buildings - AWS, 3月 20, 2026にアクセス、\nhttps://rstudio-pubs-static.s3.amazonaws.com/244473_5d13955ea0fd4e5e9d376\n161b956e9dc.html\n\n12\\. Comparative Evaluation of Regression Models for Building Energy Efficiency\nAssessment Based on Heating and Cooling Load Requirements - DergiPark, 3月\n20,2026にアクセス、https://dergipark.org.tr/tr/download/article-file/5334147\n\n13\\. 3月 20,2026にアクセス、\nhttps://lifestyle.sustainability-directory.com/learn/how-does-building-height-influ\nence-the-magnitude-of-the-stack-effect/# :~: text=Taller%20buildings%20have%\n20a%20greater%20vertical%20distance%20between%20the%20neutral,air%20l\neakage%20and%20energy%20loss.\n\n14\\. Stack Effect in High-Rise Buildings: A Review - Regional Chapters, 3月 20, 2026に\nアクセス、\n\nhttps://global.ctbuh.org/resources/papers/download/3084-stack-effect-in-high-ri\nse-buildings-a-review.pdf\n",
+            "text_vectored": "",
+            "image": {}
+        },
+        {
+            "page_number": 10,
+            "page_title": "建物のエネルギー効率・形状・性能に関する主要文献リスト, 建築物のエネルギー性能・効率・形状に関する参考資料集, 建築エネルギー効率・形状・環境性能に関する文献・データベース",
+            "page_summary": "建物の断熱性能やエネルギー効率に関する研究やデータベース、建物形状や窓面積、ガラスの種類、建物の向きなどが室内の快適性や冷暖房負荷に与える影響についてまとめられています。",
+            "page_summary_vectored": "",
+            "text": "15\\. All About The Stack Effect - Electro Industries/GaugeTech, 3月 20,2026にアクセ\nス、https://www.electroind.com/all-about-the-stack-effect/\n\n16\\. Impact of Glazing Area on Thermal Performance of Buildings - ResearchGate, 3月\n20,2026にアクセス、\nhttps://www.researchgate.net/publication/338803536_Impact of Glazing Area_o\nn Thermal Performance of Buildings\n\n17\\. An Experimental Investigation for the Influence of Glass Type on Indoor Thermal\nComfort and Cooling Energy Consumption - Purdue e-Pubs, 3月 20,2026にアクセ\nス、\n\nhttps://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1664&context=cib-confer\nences\n\n18\\. Building Energy Efficiency Prediction - Kaggle, 3月 20, 2026にアクセス、\nhttps://www.kaggle.com/code/imjielingchen/building-energy-efficiency-predictio\nn\n\n19\\. Estimation of Energy Performance of Buildings Using Machine Learning Tools -\nengrXiv, 3月 20,2026にアクセス、\nhttps://engrxiv.org/preprint/download/1050/2220\n\n20\\. Thermal Load Prediction in Residential Buildings Using Interpretable Classification\n\\- MDPI, 3月 20,2026にアクセス、https://www.mdpi.com/2075-5309/14/7/1989\n\n21\\. Relative compactness: Significance and symbolism, 3月 20, 2026にアクセス、\nhttps://www.wisdomlib.org/concept/relative-compactness\n\n22\\. A compactness measure of sustainable building forms - PMC, 3月 20,2026にアク\nセス、https://pmc.ncbi.nlm.nih.gov/articles/PMC6599769/\n\n23\\. A Review of Building Physical Shapes on Heating and Cooling ... , 3月 20,2026にア\nクセス、https://www.mdpi.com/1996-1073/17/22/5766\n\n24\\. What are energy efficient buildings ? | Equans Group, 3月 20,2026にアクセス、\nhttps://www.equans.com/glossary/what-are-energy-efficient-buildings\n\n25\\. The compactness ratio or Form Factor of a building - Emu Passive, 3月 20, 2026に\nアクセス、https://emupassive.com/the-compactness-ratio-of-a-building/\n\n26\\. Energy Efficiency - RPubs, 3月 20,2026にアクセス、\nhttps://rpubs.com/ChandraMSc/Energy_Efficiency\n\n27\\. elifkavak/energy-efficiency-dataset - GitHub, 3月 20, 2026にアクセス、\nhttps://github.com/elifkavak/energy-efficiency-dataset\n\n28\\. (PDF) THE CORRELATION BETWEEN BUILDING SHAPE AND BUILDING ENERGY\nPERFORMANCE - ResearchGate, 3月 20, 2026にアクセス、\nhttps://www.researchgate.net/publication/317565533 THE CORRELATION BETWE\nEN BUILDING SHAPE AND BUILDING ENERGY PERFORMANCE\n\n29\\. Energy Efficiency - Kaggle, 3月 20, 2026にアクセス、\nhttps://www.kaggle.com/datasets/ulrikthygepedersen/energy-efficiency\n\n30\\. The characteristics of PM emissions from construction sites during the earthwork\nand foundation stages: an empirical study evidence - PMC, 3月 20, 2026にアクセ\nス、https://pmc.ncbi.nlm.nih.gov/articles/PMC10167100/\n\n31\\. Why Is Building Orientation so Important for Efficiency? - Energy → Sustainability\nDirectory, 3月 20,2026にアクセス、\n\nhttps://energy.sustainability-directory.com/question/why-is-building-orientation-s\n",
+            "text_vectored": "",
+            "image": {}
+        },
+        {
+            "page_number": 11,
+            "page_title": "建物のエネルギー効率と性能に関する最新研究・情報リスト, 建築物の省エネ・性能最適化に関する参考文献集, 建築物のエネルギー効率向上に役立つ文献・資料一覧",
+            "page_summary": "建物の向きや窓の配置、断熱性能などが冷暖房効率やエネルギー消費に大きく影響することを解説した文献リストです。省エネ住宅やゼロエネルギー建築の設計・最適化、エネルギー効率予測手法についても紹介されています。",
+            "page_summary_vectored": "",
+            "text": "# o-important-for-efficiency/\n\n32\\. BPA Journal | How Building Orientation Impacts Overall Performance and Energy\nSavings, 3月 20,2026にアクセス、\nhttps://building-performance.org/bpa-journal/how-building-orientation-impacts-\noverall-performance-and-energy-savings/\n\n33\\. Impact of Building Orientation on Energy Performance of Residential Buildings in\nVarious Cities Across Afghanistan - MDPI, 3月 20,2026にアクセス、\nhttps://www.mdpi.com/2071-1050/16/24/11076\n\n34\\. How Building Orientation Affects Your HVAC Load and Efficiency - HVAC365, 3月\n20,2026にアクセス、\n\nhttps://hvac365.com/blog/how-building-orientation-affects-your-hvac-load-and-\nefficiency/\n\n35\\. Orientation-Dependent Window Area: Linking Solar Gains and Transmission\nLosses to Annual Heating and Cooling Loads - MDPI, 3月 20,2026にアクセス、\nhttps://www.mdpi.com/2075-5309/16/1/177\n\n36\\. Net-Zero Energy Buildings (NZEB): Integrated Design and Performance\nOptimization 1, 3月 20, 2026にアクセス、\nhttps://www.researchgate.net/publication/401446995 Net-Zero Energy Buildings\nNZEB Integrated Design and Performance_Optimization 1\n\n37\\. The Effect of Window-Wall Ratio on Heat Loss and Energy Efficiency in Buildings:\nComparative Analysis According to Different Glazing Systems and Climate Zones\n| ZeroBuild Journal, 3月 20,2026にアクセス、\nhttps://journal.zerobuild.org/index.php/zb/article/view/38\n\n38\\. Energy Analysis Dataset for Buildings | PDF - Scribd, 3月 20,2026にアクセス、\nhttps://www.scribd.com/document/905452564/Caso-Contexto-1\n\n39\\. HVAC Made Easy: A Guide to Heating & Cooling Load Estimation - PDH Online, 3\n月 20,2026にアクセス、https://pdhonline.com/courses/m196/m196content.pdf\n\n40\\. Zero-energy building - Wikipedia, 3月 20, 2026にアクセス、\nhttps://en.wikipedia.org/wiki/Zero-energy_building\n\n41\\. Building Energy Efficiency Prediction | by Tony Maddalone - Medium, 3月 20, 2026\nにアクセス、\nhttps://medium.com/@tjmaddalone/building-energy-efficiency-prediction-7fb37\nbf83f15\n\n42\\. Enhancing Building Energy Efficiency Estimations Through Graph Machine\nLearning: A Focus on Heating and Cooling Loads - MDPI, 3月 20, 2026にアクセス、\nhttps://www.mdpi.com/2075-5309/15/18/3256\n\n43\\. Energy Efficiency Prediction System - Zenodo, 3月 20, 2026にアクセス、\nhttps://zenodo.org/records/18054829\n\n44\\. Overview of Energy Conservation Systems for Buildings, 3月 20, 2026にアクセス、\nhttps://www.amt-law.com/asset/pdf/bulletins12_pdf/251028.pdf\n\n45\\. Optimization of Performance Parameter Design and Energy Use Prediction for\nNearly Zero Energy Buildings - ResearchGate, 3月 20, 2026にアクセス、\nhttps://www.researchgate.net/publication/329134189 Optimization of Performan\nce Parameter Design and Energy Use Prediction for Nearly Zero Energy Build\nings\n",
+            "text_vectored": "",
+            "image": {}
+        },
+        {
+            "page_number": 12,
+            "page_title": "ZEHの定義と今後の対策（ZEHロードマップ検討委員会報告）, ZEHロードマップ検討委員会によるZEHの定義と将来施策, ZEHロードマップ検討委員会報告：ZEHの定義と将来の取り組み",
+            "page_summary": "ZEH（ゼロ・エネルギー住宅）の定義と今後の対策について、ZEHロードマップ検討委員会の報告書を紹介しています。省エネや再生可能エネルギーの活用を推進する方針が示されています。",
+            "page_summary_vectored": "",
+            "text": "46\\. Definition of ZEH and future measures proposed by the ZEH Roadmap\nExamination Committee, 3月 20, 2026にアクセス、\nhttps://www.enecho.meti.go.jp/category/saving_and_new/saving/zeh_report/pdf/r\neport 160212 en.pdf\n",
+            "text_vectored": "",
+            "image": {}
+        }
+    ],
+    "document_uri": "s3://ai-coe-etl-pipeline-stage-1/uploads/97f4fa68-50e1-7093-a54e-0ce6407ccce2/2026/03/20/8c882338-7119-4a99-9cf0-132444b4614c.pdf",
+    "original_filename": "energy_g.pdf",
+    "process": {
+        "json_create_datetime": "2026-03-20 18:10:52",
+        "error_code": null,
+        "error message": null,
+        "ocr_model_and_version": "azure_ai_document_intelligence 2024-07-31-preview",
+        "summary_model_and_version": "gpt4o 2023-05-15"
+    }
+}
